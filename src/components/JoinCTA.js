@@ -105,7 +105,7 @@ function JoinCTA() {
             color: "#D7D7D7",
           }}
         >
-          Get in early, spots are limited.
+          Be sure to apply by 9/4
         </Typography>
       </Box>
         <Box
@@ -142,7 +142,7 @@ function JoinCTA() {
               },
             }}
           >
-            Application live
+            Apply here
           </Button>
           <Button
             component="a"

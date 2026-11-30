@@ -42,6 +42,7 @@ import logo42 from "../assets/workedLogos/logo_42.png";
 import logo43 from "../assets/workedLogos/logo_43.png";
 import logo44 from "../assets/workedLogos/logo_44.png";
 import logo45 from "../assets/workedLogos/logo_45.png";
+import logo46 from "../assets/workedLogos/logo_46.png";
 
 export const logoUrls = [
   logo2, // meta
@@ -88,6 +89,7 @@ export const logoUrls = [
   logo43, // coinbase
   logo44, // goldman sachs
   logo45, // amd
+  logo46,
 ];
 
 export const logoScaleOverrides = {
